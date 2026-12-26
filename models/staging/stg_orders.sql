@@ -8,6 +8,7 @@ O.ordersellingprice-O.ordercostprice as orderprofit,
 O.ordersellingprice,
 O.ordercostprice,
 --from raw_customers
+C.customerid,
 C.customername,
 C.segment,
 C.country,
