@@ -14,6 +14,7 @@ C.country,
 --from raw_products
 p.category,
 p.productid,
+p.productname,
 p.subcategory
 from {{ ref('raw_orders') }} as O
 left join {{ ref('raw_customers') }} as C
