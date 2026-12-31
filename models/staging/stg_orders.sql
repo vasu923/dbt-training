@@ -16,7 +16,8 @@ C.country,
 p.category,
 p.productid,
 p.productname,
-p.subcategory
+p.subcategory,
+{{ markup('ordersellingprice','ordercostprice')}} as markup
 from {{ ref('raw_orders') }} as O
 left join {{ ref('raw_customers') }} as C
 on O.customerid=C.customerid
