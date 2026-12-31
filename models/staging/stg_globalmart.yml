@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_orders.sql
+    description: one unique order per row
+    columns:
+      - name: order_id
+        description: the primary key of stg_orders
+      - name: shipmode
+        description: '{{doc("shipmode")}}'
