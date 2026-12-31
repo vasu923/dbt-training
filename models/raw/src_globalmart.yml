@@ -2,6 +2,7 @@ version: 2
 
 sources:
   - name: globalmart
+    description: a clone of the snowflake database
     database: raw
     schema: globalmart
 
@@ -9,8 +10,10 @@ sources:
       - name: customers
 
       - name: orders
+        description: raw orders table
         columns:
            - name: orderid
+             description: primary key of raw orders table
              tests:
                 - unique
                 - not_null
